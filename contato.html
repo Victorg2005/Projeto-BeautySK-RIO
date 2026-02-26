@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contato • BeautySK RIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>📩 Contato</div>
+      <div>🌊 Fale com a BeautySK RIO</div>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>BeautySK RIO</h1>
+          <span>Praia, sol e autocuidado</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação">
+        <a href="index.html">Catálogo</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-main" style="min-height:auto;">
+        <h2>Vamos conversar?</h2>
+        <p>
+          Este é um formulário ilustrativo (site fictício).  
+          Para acompanhar novidades: <strong>@beautyskrio</strong>.
+        </p>
+        <a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.instagram.com/beautyskrio/">
+          Abrir Instagram
+        </a>
+      </div>
+    </section>
+
+    <section class="section" style="padding:0 0 20px;">
+      <div class="product" style="min-height:auto;">
+        <div class="body">
+          <div class="name">Envie uma mensagem</div>
+          <div class="small">Simulação — sem backend.</div>
+
+          <div style="height:12px"></div>
+
+          <form id="contactForm">
+            <label class="small"><strong>Nome</strong></label>
+            <input type="text" required placeholder="Seu nome" style="width:100%; padding:12px; border-radius:14px; border:1px solid #e6eef6;" />
+
+            <div style="height:10px"></div>
+
+            <label class="small"><strong>E-mail</strong></label>
+            <input type="email" required placeholder="voce@email.com" style="width:100%; padding:12px; border-radius:14px; border:1px solid #e6eef6;" />
+
+            <div style="height:10px"></div>
+
+            <label class="small"><strong>Mensagem</strong></label>
+            <textarea required placeholder="Escreva aqui..." style="width:100%; min-height:120px; padding:12px; border-radius:14px; border:1px solid #e6eef6;"></textarea>
+
+            <div style="height:14px"></div>
+
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1 style="margin:0; font-size:1.05rem;">BeautySK RIO</h1>
+            <div class="small" style="color:rgba(255,255,255,.85)">Site fictício • Projeto de estudo</div>
+          </div>
+        </div>
+        <div class="copy">© <span id="year"></span> BeautySK RIO</div>
+      </div>
+
+      <div>
+        <h4 style="margin:0 0 10px;">Páginas</h4>
+        <a href="index.html">Catálogo</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </div>
+
+      <div>
+        <h4 style="margin:0 0 10px;">Instagram</h4>
+        <a target="_blank" rel="noopener" href="https://www.instagram.com/beautyskrio/">@beautyskrio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", (e)=>{
+      e.preventDefault();
+      alert("Mensagem enviada (fictício) ✅");
+      e.target.reset();
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
